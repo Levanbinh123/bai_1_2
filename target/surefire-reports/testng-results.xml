@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-10T15:16:51 GMT+07:00" name="Surefire suite" finished-at="2026-03-10T15:17:07 GMT+07:00" duration-ms="15919">
+    <groups>
+    </groups>
+    <test started-at="2026-03-10T15:16:51 GMT+07:00" name="Surefire test" finished-at="2026-03-10T15:17:07 GMT+07:00" duration-ms="15919">
+      <class name="dtm.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:dtm.LoginTest@3e2e18f2]" started-at="2026-03-10T15:16:52 GMT+07:00" name="setUp" finished-at="2026-03-10T15:16:55 GMT+07:00" duration-ms="3529" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginEmptyPassword()[pri:0, instance:dtm.LoginTest@3e2e18f2]" started-at="2026-03-10T15:16:55 GMT+07:00" name="testLoginEmptyPassword" finished-at="2026-03-10T15:16:56 GMT+07:00" duration-ms="741" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginEmptyPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:dtm.LoginTest@3e2e18f2]" started-at="2026-03-10T15:16:56 GMT+07:00" name="tearDown" finished-at="2026-03-10T15:16:56 GMT+07:00" duration-ms="354" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:dtm.LoginTest@3e2e18f2]" started-at="2026-03-10T15:16:56 GMT+07:00" name="setUp" finished-at="2026-03-10T15:16:58 GMT+07:00" duration-ms="2094" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginEmptyUsername()[pri:0, instance:dtm.LoginTest@3e2e18f2]" started-at="2026-03-10T15:16:58 GMT+07:00" name="testLoginEmptyUsername" finished-at="2026-03-10T15:16:59 GMT+07:00" duration-ms="451" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginEmptyUsername -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:dtm.LoginTest@3e2e18f2]" started-at="2026-03-10T15:16:59 GMT+07:00" name="tearDown" finished-at="2026-03-10T15:16:59 GMT+07:00" duration-ms="302" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:dtm.LoginTest@3e2e18f2]" started-at="2026-03-10T15:16:59 GMT+07:00" name="setUp" finished-at="2026-03-10T15:17:01 GMT+07:00" duration-ms="1780" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginLockedUser()[pri:0, instance:dtm.LoginTest@3e2e18f2]" started-at="2026-03-10T15:17:01 GMT+07:00" name="testLoginLockedUser" finished-at="2026-03-10T15:17:01 GMT+07:00" duration-ms="452" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginLockedUser -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:dtm.LoginTest@3e2e18f2]" started-at="2026-03-10T15:17:01 GMT+07:00" name="tearDown" finished-at="2026-03-10T15:17:02 GMT+07:00" duration-ms="348" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:dtm.LoginTest@3e2e18f2]" started-at="2026-03-10T15:17:02 GMT+07:00" name="setUp" finished-at="2026-03-10T15:17:03 GMT+07:00" duration-ms="1682" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginSuccess()[pri:0, instance:dtm.LoginTest@3e2e18f2]" started-at="2026-03-10T15:17:03 GMT+07:00" name="testLoginSuccess" finished-at="2026-03-10T15:17:04 GMT+07:00" duration-ms="664" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginSuccess -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:dtm.LoginTest@3e2e18f2]" started-at="2026-03-10T15:17:04 GMT+07:00" name="tearDown" finished-at="2026-03-10T15:17:05 GMT+07:00" duration-ms="606" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:dtm.LoginTest@3e2e18f2]" started-at="2026-03-10T15:17:05 GMT+07:00" name="setUp" finished-at="2026-03-10T15:17:06 GMT+07:00" duration-ms="1857" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWrongPassword()[pri:0, instance:dtm.LoginTest@3e2e18f2]" started-at="2026-03-10T15:17:06 GMT+07:00" name="testLoginWrongPassword" finished-at="2026-03-10T15:17:07 GMT+07:00" duration-ms="512" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWrongPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:dtm.LoginTest@3e2e18f2]" started-at="2026-03-10T15:17:07 GMT+07:00" name="tearDown" finished-at="2026-03-10T15:17:07 GMT+07:00" duration-ms="424" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- dtm.LoginTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
